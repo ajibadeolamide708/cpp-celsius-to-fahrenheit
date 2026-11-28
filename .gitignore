@@ -1,0 +1,5 @@
+# Compiled binaries
+celsius2fahrenheit
+*.exe
+*.out
+*.o
